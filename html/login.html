@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Iniciar Sesión</title>
+  <link rel="stylesheet" href="../css/registro.css" />
+</head>
+<body>
+  <div class="background">
+    <div class="register-card">
+      <h2>Iniciar Sesión</h2>
+
+      <form id="loginForm" action="../iniciar_sesion.php" method="POST">
+        
+        <div class="input-group">
+          <input type="email" id="correo" name="correo" placeholder="Correo electrónico" required>
+        </div>
+        <div class="input-group">
+          <input type="password" id="contrasena" name="contrasena" placeholder="Contraseña" required>
+        </div>
+
+        <div class="button-group">
+          <button type="submit" class="btn btn-login">Ingresar</button>
+          
+          <button type="button" class="btn btn-register" id="registerBtn">Registrarse</button>
+          <button type="button" class="btn btn-cancel" id="cancelBtn">Cancelar</button>
+        </div>
+        
+      </form>
+
+      <div id="error-message" style="color: red; text-align: center; margin-top: 10px;"></div>
+      
+    </div>
+  </div>
+
+  <script src="../js/login.js"></script>
+
+</body>
+</html>

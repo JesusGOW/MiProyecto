@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    background-color: #f9f9f9;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Header*/
+.navbar {
+    background-color: white; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+    position: fixed; 
+    top: 0;
+    width: 100%; 
+    z-index: 1001; 
+    padding: 1rem 1rem;
+}
+.logo, .nav-links a { color: #5F8356; text-decoration: none; font-weight: 600; }
+.logo { font-size: 1.8rem; }
+.nav-links { list-style: none; display: flex; gap: 1.5rem; margin: 0; }
+.nav-links a:hover { color: #CA752B; }
+
+.profile-container {
+    margin-top: 80px; 
+}
+
+/* Sidebar de Perfil */
+.profile-sidebar {
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.profile-userpic img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 0 auto;
+    display: block;
+}
+.profile-usertitle {
+    text-align: center;
+    margin-top: 20px;
+}
+.profile-usertitle-name {
+    color: #5F8356;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.profile-usermenu {
+    margin-top: 30px;
+}
+.profile-usermenu .nav-link {
+    color: #555;
+    font-size: 1rem;
+    padding: 10px 15px;
+    border-radius: 6px;
+}
+.profile-usermenu .nav-link:hover {
+    background-color: #f0f0f0;
+    color: #5F8356;
+}
+.profile-usermenu .nav-link.active {
+    background-color: #5F8356;
+    color: #fff;
+}
+
+/* Contenido Principal */
+.tab-content {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Tarjetas de cursos */
+.card {
+    border: 1px solid #ddd;
+}
+.card-title {
+    color: #5F8356;
+}
